@@ -24,6 +24,7 @@ credit:
     - qSOFA（快速篩檢）：:red[RR ≥ 22/min、SBP ≤ 100 mmHg]、意識改變（GCS < 15）（≥ 2 項 → 高危）。
 - **Septic shock**：Sepsis + 充分輸液後仍需 vasopressor 維持 :red[MAP ≥ 65 + lactate > 2 mmol/L]。
 - Hour-1 Bundle：測 lactate → 血液培養（**抗生素前**）→ 廣效抗生素 → :red[30 mL/kg crystalloid] → vasopressor（**Norepinephrine 首選**）。
+    - 到院前提早給藥沒有額外好處：PITSTOP（JAMA 2026，加拿大，發燒合併 SBP < 100 的疑似敗血症）救護車上 Ceftriaxone 1 g IM 或最多 2 L 輸液，住院死亡率都和一般做法相同（約 18%）；荷蘭 PHANTASi（2017）結論相同。到院後仍應儘早給抗生素。詳見 [[2026-w48#救護車上先打抗生素、先多給輸液，都沒有降低敗血症死亡率：加拿大 PITSTOP 析因試驗|醫學周報 2026 第 48 週]]
 - 外科觀點詳見 [[外科概論#Sepsis 與 Septic Shock|外科概論的 Sepsis 與 Septic Shock]]；休克的鑑別詳見 [[心血管系統主訴#低血壓與休克（Hypotension / Shock）|低血壓與休克]]
 
 ### 常用抗生素
