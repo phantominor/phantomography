@@ -634,6 +634,7 @@ credit:
     - 禁忌：腎功能不全、消化性潰瘍、凝血異常、[[耳鼻喉科#鼻息肉（Nasal Polyps）|aspirin-exacerbated respiratory disease]]。
 - **Gabapentin/Pregabalin**：α₂δ calcium channel 調節；神經病變痛、術後輔助止痛。
 - **Ketamine**（低劑量 sub-anesthetic）：NMDA antagonist；opioid tolerance 者有效、預防慢性術後痛。
+    - 新證據：ROCKet 試驗（Lancet 2026，4,884 位大手術病人）術中加術後 72 小時靜脈 ketamine，3 個月慢性術後疼痛或死亡 22.6% vs 安慰劑 24.6%，**沒有顯著減少**；精神副作用 28% vs 13%。預防慢性術後痛的說法來自小型試驗，目前最大的試驗沒有證實。詳見 [[2026-w49#手術全程加 72 小時點滴 ketamine，沒有減少慢性術後疼痛：4,884 人的 ROCKet 試驗|醫學周報 2026 第 49 週]]
 - **Dexamethasone**：單劑可減少 PONV 和術後止痛需求。
 
 ### 止痛技術：PCA 與 Epidural
