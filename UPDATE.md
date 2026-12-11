@@ -1,4 +1,10 @@
 <!-- UPDATE.md -->
+[2026/12/07]
+- **醫學周報 2026 第 49 週**: 新增 `content/weekly/2026/2026-w49.md`，共 14 則（頭條 1、臨床更新 2、新研究 5、台灣醫界 2、國際醫界 2、正反觀點 1、醫學史 1）
+  - 頭條：CEFMEC 試驗，cefmetazole 治療 ESBL 大腸桿菌菌血症不劣於 meropenem
+  - 對話：ROCKet 圍術期 ketamine 試驗，角色借用《派遣女醫X》大門未知子與城之內博美，並加進 weekly_v4 §5 已用過角色清單（一併補上第 48 週）
+  - 知識頁：β-lactam（cephamycin 加 CEFMEC）、麻醉科（多模式止痛的 ketamine 加 ROCKet 陰性結果）、產科（oxytocin 加 iHOLDs）、代謝內分泌科（骨質疏鬆症加 denosumab 與拔牙時機）
+  - 第 46 週台大急診那則補「後續」連結；追蹤清單更新台大急診，新增高醫工會、Karen Booth 案、hEDS 改名，並補登第 48 週的台中榮總案
 [2026/11/30]
 - **醫學周報 2026 第 48 週**: 新增 `content/weekly/2026/2026-w48.md`，共 12 則（頭條 1、臨床更新 2、新研究 5、台灣醫界 2、國際醫界 1、醫學史 1）
   - 頭條：FDA 核准 giredestrant 用於早期乳癌術後輔助治療（lidERA）

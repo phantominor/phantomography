@@ -625,6 +625,7 @@ credit:
 - 產程增強（augmentation）及引產用。
 - 持續 IV infusion + 胎心監測。
 - 併發症：子宮過度收縮（tachysystole）→ 胎兒窘迫；水中毒（ADH 類似作用）。
+- 高劑量沒有好處：iHOLDs 試驗（Lancet 2026，英國第一胎引產）高劑量（4 起始、最高 64 mU/min）對標準劑量（2 起始、最高 32 mU/min），剖腹產 45% vs 40% 沒有減少，tachysystole 43% vs 35% 反而增加，因無效提前停止。詳見 [[2026-w49#引產時加倍劑量的催產素沒有減少剖腹產，反而增加子宮過度收縮：英國 iHOLDs 試驗提前停止|醫學周報 2026 第 49 週]]
 
 ### 剖腹產（Cesarean Section）
 

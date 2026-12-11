@@ -870,6 +870,7 @@ credit:
 
 ::chart{id="osteoporosis-treatment"}
 
+- **Denosumab 與拔牙**：韓國健保 4.2 萬人研究（JAMA Intern Med 2026），距離上一針 ≤ 90 天拔牙的 MRONJ 風險最高，5–7 個月開始下降（aHR 0.71），> 9 個月降到約四分之一（aHR 0.28），延後到 9 個月內骨折沒有增加 → 擇期拔牙可排在下一針預定日附近、拔完再補打（觀察性研究）。詳見 [[2026-w49#打 denosumab 的骨鬆病人要拔牙，距離上一針愈久，顎骨壞死風險愈低：韓國 4 萬人研究，9 個月內骨折沒有增加|醫學周報 2026 第 49 週]]
 - 詳見 [[肌肉骨骼系統主訴#骨痛與脆弱性骨折（Bone Pain / Fragility Fracture）|骨痛與脆弱性骨折]]
 
 ### 骨軟化症與佝僂病（Osteomalacia / Rickets）

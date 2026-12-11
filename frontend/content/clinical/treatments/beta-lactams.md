@@ -216,6 +216,7 @@ autolink:
     - Cefoxitin + Doxycycline → [[婦科#骨盆腔炎（Pelvic Inflammatory Disease, PID）|PID]]。
     - **對 ESBL 較穩定**（7-α-methoxy），但**會被 AmpC 水解**。
     - **ESBL 菌血症證據不一**：台灣長庚研究 → Flomoxef 死亡率高於 carbapenem（MIC 2–8 時更差）→ 只在病情穩定、MIC 低時考慮。
+    - **Cefmetazole 有隨機試驗支持**：CEFMEC（Lancet Infect Dis 2026，日本 27 家醫院）對 cefmetazole 敏感的 ESBL 大腸桿菌菌血症，Cefmetazole 1 g q8h 對 Meropenem 1 g q8h，30 天死亡率 2% vs 5%，**不劣於** carbapenem；收案病人年齡中位數 82 歲、整體死亡率低，重症病人證據仍少 → 病情穩定、藥敏確認後可作為 carbapenem-sparing 選項。詳見 [[2026-w49#ESBL 大腸桿菌菌血症不一定要用 carbapenem：日本 CEFMEC 試驗，cefmetazole 的 30 天死亡率不劣於 meropenem|醫學周報 2026 第 49 週]]
     - **Cefmetazole**：NMTT 側鏈 → 凝血異常、disulfiram-like。
 - 不涵蓋：**Pseudomonas**、Enterococcus。
 
