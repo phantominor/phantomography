@@ -1,4 +1,12 @@
 <!-- UPDATE.md -->
+[2026/12/12]
+- **合併周報 W48、W49 並在本機補齊**: 兩個雲端排程 PR 分支合併進 main（解決 UPDATE、weekly_v4 角色清單、追蹤清單的衝突）
+  - W48 新增論壇熱議：台中牙醫師遇害 8 年，家屬一年收到賠償 529 元（含犯罪被害補償制度評析）
+  - W49 新增臨床更新：健保 12 月新制（取消 C 肝 DAAs 再治療限制、mirvetuximab、CDK4/6 擴大到早期乳癌、急診訪視獎勵）；國際醫界：IARC 把吸食大麻列為 2A 類致癌物
+  - W49 新增論壇熱議：消基會洗沐用品游離甲醛抽驗、「血壓藥要吃一輩子嗎」
+- **醫學周報加入 NEJM Resident Briefing**: 藍圖 `weekly_v5.md`（新分段「NEJM 住院醫師精選」§2.1、本機補齊流程 §8.1），`WEEKLY_KINDS` 加分段，/weekly 技能改看 v5
+  - 新增 `scripts/pull-nejm.mjs`（`npm run pull-nejm`）：從 phantomajor 行事曆收件匣讀出 NEJM 簡報，網址全部拿掉後存成 `temp/nejm-briefing/<寄信日>.md`，只讀不刪
+  - phantomajor 的 Gmail Apps Script 改成只有 HTML 的信轉文字，並加 `backfillNejm`；/quest 刪 NEJM 信前先跑 pull-nejm
 [2026/12/07]
 - **醫學周報 2026 第 49 週**: 新增 `content/weekly/2026/2026-w49.md`，共 14 則（頭條 1、臨床更新 2、新研究 5、台灣醫界 2、國際醫界 2、正反觀點 1、醫學史 1）
   - 頭條：CEFMEC 試驗，cefmetazole 治療 ESBL 大腸桿菌菌血症不劣於 meropenem

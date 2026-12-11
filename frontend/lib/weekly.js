@@ -2,7 +2,7 @@
 // 醫學周報（content/weekly/<YYYY>/<YYYY>-w<WW>.md）：依期別排序的列表（::weekly）、左側導覽、頁首資訊用的資料。
 // 每期內文的 h2 是分段（WEEKLY_KINDS，沒有內容的分段不寫）；每則消息包在 :::news{subjects="…" evidence="…" source="…" date="…" url="…"} 裡。
 
-export const WEEKLY_KINDS = ['本週頭條', '臨床更新', '新研究', '台灣醫界', '國際醫界', '正反觀點', '醫學史與冷知識', '本週數字', '論壇熱議（未查證）'];
+export const WEEKLY_KINDS = ['本週頭條', '臨床更新', '新研究', 'NEJM 住院醫師精選', '台灣醫界', '國際醫界', '正反觀點', '醫學史與冷知識', '本週數字', '論壇熱議（未查證）'];
 
 // 每則消息的證據強度標籤（evidence）；論壇熱議一律「未查證」
 export const EVIDENCE_LEVELS = ['大型臨床試驗', '初步研究', '預印本', '指引', '專家意見或個案', '官方公告', '媒體報導', '未查證'];
