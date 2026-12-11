@@ -1,5 +1,10 @@
 <!-- UPDATE.md -->
 [2026/12/12]
+- **周報 W48、W49 加入 NEJM 住院醫師精選**: Apps Script 更新與 backfillNejm 後，存下 10/15–12/10 共 9 封 NEJM Resident Briefing
+  - W48：eplontersen 治療 ATTR 心肌病變（CARDIO-TTRansform，未達主要終點）、巨細胞動脈炎回顧
+  - W49：骨科感染局部抗生素後全身抗生素短療程不劣於長療程（SOLARIO）、CAR-T 後低丙種球蛋白血症（Clinical Problem-Solving）
+  - `pull-nejm` 只留文章內容，拿掉收件人姓名、email、廣告與徵才；`temp/nejm-briefing/` 改為不進版控（NEJM 原文版權），藍圖 v5、/weekly、MANUAL 同步改成只在本機補齊
+[2026/12/12]
 - **合併周報 W48、W49 並在本機補齊**: 兩個雲端排程 PR 分支合併進 main（解決 UPDATE、weekly_v4 角色清單、追蹤清單的衝突）
   - W48 新增論壇熱議：台中牙醫師遇害 8 年，家屬一年收到賠償 529 元（含犯罪被害補償制度評析）
   - W49 新增臨床更新：健保 12 月新制（取消 C 肝 DAAs 再治療限制、mirvetuximab、CDK4/6 擴大到早期乳癌、急診訪視獎勵）；國際醫界：IARC 把吸食大麻列為 2A 類致癌物

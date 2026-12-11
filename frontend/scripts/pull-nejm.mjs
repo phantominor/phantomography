@@ -44,15 +44,20 @@ if (!res.ok) {
 const { inbox = [] } = JSON.parse(text);
 
 // 網址一律拿掉：NEJM 的追蹤連結帶個人登入碼（ssotoken），不能進版控
+// 收件人的 email 也拿掉（頁尾有「This email was sent to …」）
 const scrub = (s) => s
   .replace(/\(\s*https?:\/\/[^)]*\)/g, '')
   .replace(/https?:\/\/\S+/g, '')
-  .replace(/[ \t]+\n/g, '\n')
+  .replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, '')
+  .replace(/&raquo;/g, '»')
+  .split('\n').map((l) => l.replace(/[\s\u00a0\u200b-\u200d\ufeff]+$/g, '').replace(/^[\s\u00a0\u200b-\u200d\ufeff]+/g, '')).join('\n')
   .replace(/\n{3,}/g, '\n\n')
   .trim();
 
-// 頁尾的退訂、地址、版權宣告不留
-const FOOTER = /(To ensure you always receive|Unsubscribe from this alert|860 Winter Street|Copyright \(c\))/i;
+// 信頭（含收件人姓名、廣告）只留「Resident Briefing」標題之後；徵才、訂閱廣告、頁尾都不留
+const HEADER = /^Resident Briefing$/m;
+const FOOTER = /(^Physician Jobs$|^SPECIAL OFFER$|^FOLLOW US$|This email was sent to|To ensure you always receive|Unsubscribe from this alert|860 Winter Street|Copyright \(c\))/im;
+const DROP = /^(ADVERTISEMENT|SUBSCRIBE|View in browser|The New England Journal of Medicine)$/;
 
 fs.mkdirSync(OUT, { recursive: true });
 let saved = 0;
@@ -67,8 +72,11 @@ for (const item of inbox) {
 
   const start = lines.findIndex((l) => l.trim() === '');
   let content = scrub(lines.slice(start + 1).join('\n'));
+  const head = content.search(HEADER);
+  if (head >= 0) content = content.slice(head).replace(HEADER, '').trim();
   const cut = content.search(FOOTER);
   if (cut > 0) content = content.slice(0, cut).trim();
+  content = content.split('\n').filter((l) => !DROP.test(l)).join('\n').replace(/\n{3,}/g, '\n\n').trim();
   const htmlOnly = /does not support HTML/i.test(content);
 
   const file = path.join(OUT, `${date}.md`);
@@ -85,10 +93,10 @@ for (const item of inbox) {
     '',
   ].join('\n');
 
-  // 已經有內容較完整的檔案（例如 backfillNejm 之後）就不要用只有主旨的版本覆蓋；used_in 保留
+  // 已經有完整內文的檔案（例如 backfillNejm 之後）就不要用只有主旨的版本覆蓋；used_in 保留
   if (fs.existsSync(file)) {
     const old = fs.readFileSync(file, 'utf8');
-    if (old.length >= out.length && !old.includes('這封只收到主旨')) continue;
+    if (out.includes('這封只收到主旨') && !old.includes('這封只收到主旨')) continue;
     const used = old.match(/^used_in: (.*)$/m);
     fs.writeFileSync(file, used ? out.replace('used_in: ""', `used_in: ${used[1]}`) : out);
   } else {

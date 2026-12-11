@@ -26,7 +26,7 @@ v5 的改變：
 
 ### 2.1 NEJM 住院醫師精選
 
-- 來源：NEJM 每週寄給住院醫師的 NEJM Resident Briefing（`resebulletin@n.nejm.org`）。信件由 phantomajor 的 Apps Script（`frontend/scripts/gmail-to-quest.gs`）送進行事曆收件匣，`npm run pull-nejm` 存成 `temp/nejm-briefing/<寄信日>.md`（網址全部拿掉，NEJM 的追蹤連結帶個人登入碼）。
+- 來源：NEJM 每週寄給住院醫師的 NEJM Resident Briefing（`resebulletin@n.nejm.org`）。信件由 phantomajor 的 Apps Script（`frontend/scripts/gmail-to-quest.gs`）送進行事曆收件匣，`npm run pull-nejm` 存成 `temp/nejm-briefing/<寄信日>.md`（只留文章內容；網址、收件人姓名與 email 全部拿掉，NEJM 的追蹤連結帶個人登入碼）。原文版權屬 NEJM，這個資料夾不進版控，周報裡只寫自己的整理，不轉貼原文。
 - 收哪幾封：寄信日落在本期 `start`–`end` 的；`used_in` 已經填了的不重複收。
 - 寫法：每封信寫成一則，h3 標題寫寄信日與各篇主題（例如「NEJM Resident Briefing 12 月 10 日：冠狀動脈繞道手術回顧、眩暈合併左心房腫塊的病例討論」）；每篇文章一個 h4（中文主題 + 文章類型，例如 Review Article、Case Records、Clinical Problem-Solving、Original Article），下面 3–5 點重點，最後附 DOI 連結。
 - 每篇都要讀過：用 NEJM RSS 或 PubMed E-utilities 以標題找到文章、讀摘要；沒有摘要的（Case Records、Clinical Problem-Solving、Images）只寫讀得到的部分（標題、病人的主訴與表現），**不猜最後診斷**。
@@ -34,7 +34,8 @@ v5 的改變：
 - `evidence`：原著論文寫「大型臨床試驗」或「初步研究」，回顧與病例討論寫「專家意見或個案」，一封信混合時取其中最主要的。
 - 寫完在檔案 frontmatter 的 `used_in` 填期別（例如 `"2026-W50"`）。
 - 只收到主旨的信（Apps Script 改成 HTML 轉文字之前進來的）：主旨裡「/」分隔的就是各篇標題，照樣找文章寫。
-- 雲端排程讀得到已經 push 的 `temp/nejm-briefing/`；本期的信還沒存檔時，PR 說明寫「NEJM Resident Briefing 未存檔」，在本機補。
+- 雲端排程讀不到（資料夾不進版控），一律在本機補齊時寫（§8.1）；雲端的 PR 說明寫「NEJM 住院醫師精選待本機補」。
+- 出處寫「NEJM Resident Briefing YYYY/M/D（電子報）」不加連結，各篇文章連 DOI。
 
 ## 3. 每則條目
 

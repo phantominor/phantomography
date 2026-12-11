@@ -34,7 +34,7 @@ phantomography 接下來的待辦事項。完成的項目直接刪掉（完成�
 ## 醫學周報
 
 - [ ] 雲端排程讀不到 PTT（W46–W49 都是）：PR 說明寫「被執行環境的權限檢查擋下」，本機正常。要查是雲端的工具權限還是網路設定；在那之前，每期合併前在本機說「補齊周報」（v5 §8.1）。
-- [ ] NEJM Resident Briefing：把 phantomajor 更新後的 `gmail-to-quest.gs` 貼回 Apps Script，執行 `backfillNejm`；之後 Claude 補寫 W48、W49 的「NEJM 住院醫師精選」（12/10 那封已存檔，只有主旨，留給 W50）。
+- [ ] NEJM Resident Briefing 已存檔 10/15–12/10 共 9 封（W48、W49 已寫）：W43–W47 要不要回頭補「NEJM 住院醫師精選」等你決定；12/10 那封留給 W50。
 
 ## 題庫
 

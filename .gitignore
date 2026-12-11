@@ -29,3 +29,6 @@ frontend/lib/searchIndexFile.json
 # 建置時產生的 sitemap 與 robots.txt
 frontend/public/sitemap.xml
 frontend/public/robots.txt
+
+# NEJM Resident Briefing 原文（版權屬 NEJM，只在本機當周報題材，不進版控）
+temp/nejm-briefing/

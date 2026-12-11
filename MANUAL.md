@@ -34,7 +34,8 @@
     - 或在本機說「合併周報」：Claude 把 PR 分支合併進 main、跑 build 檢查，問過我之後 `git push` 上線（累積兩期以上、PR 之間有衝突時用這個）。
 - 合併前在本機說「補齊周報」：Claude 在本機重查 PR 說明裡「連不上或略過的來源」，並補上雲端做不到的三樣：NEJM 住院醫師精選、PTT 論壇熱議、雲端漏掉的大眾健康新聞。
 - NEJM Resident Briefing：信會自動經 Gmail → 行事曆收件匣進來，/quest 或「補齊周報」時存進 `temp/nejm-briefing/`，下一期周報收進「NEJM 住院醫師精選」。
-    - 第一次設定：把 phantomajor 的 `frontend/scripts/gmail-to-quest.gs` 整份重新貼到 Apps Script（只有 HTML 的信才收得到內文），再選 `backfillNejm` → 執行一次，補回以前只收到主旨的簡報。
+    - 存檔只在本機（NEJM 原文不進版控），所以雲端出的周報沒有這段，合併前說「補齊周報」才會補上。
+    - 以前只收到主旨的簡報：在 Apps Script 選 `backfillNejm` → 執行（近 60 天）。
     - 手動存檔：`cd frontend && npm run pull-nejm`。
 - 手動做一期：說 `/weekly`。
 - 對周報有意見：直接說，或用批註。

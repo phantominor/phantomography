@@ -19,7 +19,7 @@ cd frontend && node scripts/weekly-period.mjs 2026-10-21 # 指定某一週
 
 ## 2. 蒐集
 
-- **NEJM Resident Briefing**（v5 §2.1）：本機先跑 `cd frontend && npm run pull-nejm`（雲端沒有 phantomajor，跳過這步、直接看檔案）；`temp/nejm-briefing/` 裡寄信日在 `start`–`end`、`used_in` 是空的，就是本期「NEJM 住院醫師精選」要寫的信。每篇用 NEJM RSS 或 PubMed 以標題找到、讀摘要再寫，寫完填 `used_in`。雲端找不到本期的信時，PR 說明寫「NEJM Resident Briefing 未存檔」。
+- **NEJM Resident Briefing**（v5 §2.1）：本機先跑 `cd frontend && npm run pull-nejm`（雲端沒有 phantomajor、資料夾也不進版控，雲端跳過整段，留給本機補齊）；`temp/nejm-briefing/` 裡寄信日在 `start`–`end`、`used_in` 是空的，就是本期「NEJM 住院醫師精選」要寫的信。每篇用 NEJM RSS 或 PubMed 以標題找到、讀摘要再寫，寫完填 `used_in`。雲端的 PR 說明寫「NEJM 住院醫師精選待本機補」。
 - 只收發表日落在 `start`–`end` 的消息（指引、新聞稿以發布日為準；論文以線上發表日為準，紙本刊出日不算）。
 - 期刊用官方提供給程式讀的管道，不抓文章頁、不偽裝瀏覽器：
     - 目錄：各期刊 RSS（NEJM `https://www.nejm.org/action/showFeed?type=etoc&feed=rss&jc=nejm`、Lancet `https://www.thelancet.com/rssfeed/lancet_online.xml`、Nature Medicine `https://www.nature.com/nm.rss`、JAMA `https://jamanetwork.com/rss/site_3/67.xml`、BMJ `http://feeds.bmj.com/bmj/recent` 等；JAMA 的 RSS 是紙本期目錄，多數論文已在前幾週線上發表）。
