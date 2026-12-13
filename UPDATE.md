@@ -1,4 +1,12 @@
 <!-- UPDATE.md -->
+
+[2026/12/14]
+- **醫學周報 2026 第 50 週（雲端排程）**: 新增 `content/weekly/2026/2026-w50.md`，14 則加論壇 1 則
+  - 頭條：三班護病比正式公告，全面實施延到 2028 年 5 月；對話用《Grey's Anatomy》Meredith Grey 與 Miranda Bailey 談英國 NHS 術前小口喝水
+  - 知識頁：麻醉科「NPO 禁食指引」加英國 Sip Til Send 一行；第 49 週 hEDS 那則補「後續」連結
+  - 藍圖 v4、v5 §5 已用過角色清單加入第 50 週
+  - 追蹤清單：hEDS 更新，新增三班護病比、癌症新藥基金、ADA 執行長、禾馨前醫師誹謗案
+  - NEJM 住院醫師精選待本機補
 [2026/12/12]
 - **周報 W48、W49 加入 NEJM 住院醫師精選**: Apps Script 更新與 backfillNejm 後，存下 10/15–12/10 共 9 封 NEJM Resident Briefing
   - W48：eplontersen 治療 ATTR 心肌病變（CARDIO-TTRansform，未達主要終點）、巨細胞動脈炎回顧
