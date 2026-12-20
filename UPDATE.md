@@ -1,4 +1,12 @@
 <!-- UPDATE.md -->
+[2026/12/21]
+- **醫學周報 2026 第 51 週（雲端排程）**: 新增 `content/weekly/2026/2026-w51.md`，14 則
+  - 頭條：重症流感 oseltamivir 的第一個隨機試驗 REMAP-CAP（無效、有傷害訊號）；對話用《浪漫醫生金師傅》金師傅與姜東柱
+  - 知識頁：抗病毒藥物「Neuraminidase 抑制劑」加 REMAP-CAP、胸腔內科「肺栓塞」加 PEITHO-3、腎臟內科「高血鉀」加三組比較試驗
+  - 第 47 週健保署長、第 49 週台大急診兩則補「後續」連結
+  - 藍圖 v4、v5 §5 已用過角色清單加入第 50、51 週
+  - 追蹤清單：更新三班護病比、癌症新藥基金、hEDS、台大急診、健保署長、daraxonrasib；新增本土茲卡、新疆 MERS、事後避孕藥試辦、鄭文芳案、振興詐保、Nature CHD3 撤稿、Blacklight
+  - NEJM 住院醫師精選、論壇熱議待本機補
 [2026/12/12]
 - **周報 W48、W49 加入 NEJM 住院醫師精選**: Apps Script 更新與 backfillNejm 後，存下 10/15–12/10 共 9 封 NEJM Resident Briefing
   - W48：eplontersen 治療 ATTR 心肌病變（CARDIO-TTRansform，未達主要終點）、巨細胞動脈炎回顧
