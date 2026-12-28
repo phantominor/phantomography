@@ -685,6 +685,7 @@ credit:
     1. **Calcium gluconate**：穩定心肌膜電位（**最優先，不降 K⁺**）；效果數分鐘起、維持 30–60 分鐘。
     2. **Insulin + Glucose**：最可靠的細胞內移療法（注意低血糖）。
     3. **β₂-agonist（高劑量吸入）**：K⁺ 移入細胞。
+        - 法國急診隨機試驗（JAMA Intern Med 2026）：60 分鐘血鉀下降 salbutamol 10 mg 霧化 0.8、insulin + glucose 1.1、兩者合併 1.3 mEq/L，合併比單用 insulin 多降 0.22 mEq/L；臨床結果是否改善未知。詳見 [[2026-w51#急診高血鉀：salbutamol 加 insulin 一起用，1 小時血鉀降最多，比單用 insulin 多降 0.22 mEq/L|醫學周報 2026 第 51 週]]
     4. **NaHCO₃**：僅在合併代謝性酸中毒時輔助使用，單獨降鉀效果差，非常規。
     5. **腸道排鉀**：Kayexalate/Kalimate 起效慢（數小時）、有腸壞死風險。
     6. **Loop diuretics**：腎功能尚可者促腎臟排 K⁺。
