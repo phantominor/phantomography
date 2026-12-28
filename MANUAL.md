@@ -27,23 +27,17 @@
 
 ## 醫學周報
 
-- 自動產出：
-    - 每週一早上約 6 點自動產出 → GitHub 出現 `weekly/<期別>` 的 PR
-- 讓周報上線：
-    - GitHub 的 Pull requests → 點進 `weekly/<期別>` → Merge pull request → Confirm merge → 回本機跑 `git pull`
-    - 或在本機說「合併周報」：Claude 把 PR 分支合併進 main、跑 build 檢查，問過我之後 `git push` 上線（累積兩期以上、PR 之間有衝突時用這個）。
-- 合併前在本機說「補齊周報」：Claude 在本機重查 PR 說明裡「連不上或略過的來源」，並補上雲端做不到的三樣：NEJM 住院醫師精選、PTT 論壇熱議、雲端漏掉的大眾健康新聞。
-- NEJM Resident Briefing：信會自動經 Gmail → 行事曆收件匣進來，/quest 或「補齊周報」時存進 `temp/nejm-briefing/`，下一期周報收進「NEJM 住院醫師精選」。
-    - 存檔只在本機（NEJM 原文不進版控），所以雲端出的周報沒有這段，合併前說「補齊周報」才會補上。
-    - 以前只收到主旨的簡報：在 Apps Script 選 `backfillNejm` → 執行（近 60 天）。
-    - 手動存檔：`cd frontend && npm run pull-nejm`。
-- 手動做一期：說 `/weekly`。
-- 對周報有意見：直接說，或用批註。
-- 排程管理：https://claude.ai/code/routines/trig_017wAfVJFz7YjCRYmRtbQMBJ
-- 週一沒看到 PR：
-    - 先到排程管理頁看執行紀錄；最常見的原因是雲端環境的網路權限擋住了資料來源。
-    - 雲端環境的網路權限要設成「完整存取」（Full）：https://claude.ai/code → 環境設定 → Default → Network access。
-    - 臨時補做：在本機說「做周報」或 `/weekly`，Claude 會直接寫好、commit，再 `git push` 上線。
+全部在 Claude Duet 的 phantomography 頻道跑，不用開本機。
+
+- 自動產出：每週一早上 06:47（台北）頻道排程產出上一週的周報 → GitHub 出現 `weekly/<期別>` 的 PR → 頻道貼一則回報（PR 連結、各分段則數、頭條、讀不到的來源）。
+- NEJM 住院醫師精選：排程直接用 Gmail 讀 NEJM Resident Briefing 的信，寫進當期，不用另外存檔。
+- 論壇熱議：Duet 讀不到 PTT，想收哪篇就把文章連結或內容貼到頻道，說「收進周報」。
+- 讓周報上線：在頻道說「合併周報」→ Claude 把所有還沒合併的周報 PR 由舊到新合併、解衝突、build 檢查，確認網站上看得到每一期再回報。
+    - 也可以自己在 GitHub 的 Pull requests → 點進 `weekly/<期別>` → Merge pull request → Confirm merge。
+- 合併前想補：在頻道說「補齊周報」→ Claude 重查 PR 說明裡讀不到的來源、補沒寫到的 NEJM 住院醫師精選和漏掉的大眾健康新聞。
+- 手動做一期：在頻道說「做周報」或 `/weekly`。
+- 對周報有意見：直接在頻道說，或用批註。
+- 週一沒看到 PR：在頻道問一聲，Claude 會查排程的執行紀錄、需要的話直接補做。
 
 ## 上線與預覽
 

@@ -1,11 +1,11 @@
 ---
 name: weekly
-description: 產出一期醫學周報（談資週報）：蒐集上一週醫學生、住院醫師聊得起來的醫界話題（研究、指引與新藥、台灣與國際醫界人物事件、正反觀點、醫學史、論壇熱議），每則先寫背景知識、再寫成敘述性的說明文並標證據強度，連回醫學筆記；不經使用者審核，直接寫進 content/weekly/、建置檢查、commit。使用者說 /weekly、「做周報」、「這週的醫學周報」，或雲端排程每週觸發時使用。
+description: 產出一期醫學周報（談資週報）：蒐集上一週醫學生、住院醫師聊得起來的醫界話題（研究、指引與新藥、台灣與國際醫界人物事件、正反觀點、醫學史、論壇熱議），每則先寫背景知識、再寫成敘述性的說明文並標證據強度，連回醫學筆記；不經使用者審核，直接寫進 content/weekly/、建置檢查、commit。使用者說 /weekly、「做周報」、「這週的醫學周報」、「補齊周報」、「合併周報」，或 Duet 頻道排程每週觸發時使用。
 ---
 
 # /weekly：一期醫學周報
 
-規格以藍圖 `frontend/blueprints/weekly_v5.md` 為準（v4 加上 NEJM Resident Briefing 與本機補齊；新版本出來就看新版）。下文的 v4 §N 在 v5 同一節。檔案位置、frontmatter、期別在 v1 §3–§5。
+規格以藍圖 `frontend/blueprints/weekly_v6.md` 為準（v5 改成全部在 Claude Duet 跑；新版本出來就看新版）。下文的 v4 §N、v5 §N 在 v6 同一節。檔案位置、frontmatter、期別在 v1 §3–§5。
 
 ## 1. 算期別
 
@@ -19,11 +19,11 @@ cd frontend && node scripts/weekly-period.mjs 2026-10-21 # 指定某一週
 
 ## 2. 蒐集
 
-- **NEJM Resident Briefing**（v5 §2.1）：本機先跑 `cd frontend && npm run pull-nejm`（雲端沒有 phantomajor、資料夾也不進版控，雲端跳過整段，留給本機補齊）；`temp/nejm-briefing/` 裡寄信日在 `start`–`end`、`used_in` 是空的，就是本期「NEJM 住院醫師精選」要寫的信。每篇用 NEJM RSS 或 PubMed 以標題找到、讀摘要再寫，寫完填 `used_in`。雲端的 PR 說明寫「NEJM 住院醫師精選待本機補」。
+- **NEJM Resident Briefing**（v6 §2.1）：用 Gmail 連接器搜 `from:resebulletin@n.nejm.org after:<start> before:<end 的隔天>`，讀寄信日在 `start`–`end` 的信，就是本期「NEJM 住院醫師精選」要寫的信。每篇用 PubMed 連接器或 NEJM RSS 以標題找到、讀摘要再寫。信裡的連結帶個人登入碼，不開、不轉貼。
 - 只收發表日落在 `start`–`end` 的消息（指引、新聞稿以發布日為準；論文以線上發表日為準，紙本刊出日不算）。
 - 期刊用官方提供給程式讀的管道，不抓文章頁、不偽裝瀏覽器：
     - 目錄：各期刊 RSS（NEJM `https://www.nejm.org/action/showFeed?type=etoc&feed=rss&jc=nejm`、Lancet `https://www.thelancet.com/rssfeed/lancet_online.xml`、Nature Medicine `https://www.nature.com/nm.rss`、JAMA `https://jamanetwork.com/rss/site_3/67.xml`、BMJ `http://feeds.bmj.com/bmj/recent` 等；JAMA 的 RSS 是紙本期目錄，多數論文已在前幾週線上發表）。
-    - 摘要與數字：PubMed E-utilities，`esearch.fcgi?db=pubmed&term=<關鍵字>+AND+N+Engl+J+Med[ta]&datetype=edat&mindate=<start>&maxdate=<end>` 找 PMID，再 `efetch.fcgi?db=pubmed&id=<PMID>&rettype=abstract&retmode=text` 讀摘要（不要開 pubmed.ncbi.nlm.nih.gov 網頁，會跳 CAPTCHA）。開放取用全文用 Europe PMC REST API。
+    - 摘要與數字：PubMed 連接器（`search_articles` 找 PMID、`get_article_metadata` 讀摘要；Duet 的終端機連不到 E-utilities，也不要開 pubmed.ncbi.nlm.nih.gov 網頁，會跳 CAPTCHA）。開放取用全文用 PubMed 連接器的 `get_full_text_article`。
     - `url` 寫 `https://doi.org/<DOI>`。
 - **大眾健康新聞**：台灣與國際的健康新聞網站每週都有「一般民眾也會受影響」的重要發現或改變（新藥、大型研究、篩檢與用藥建議），病人與家屬會拿來問，這類題材要收，即使只是早期試驗（標好證據強度、寫清楚限制）：
     - 用網路搜尋限定網域找本期的題目（`allowed_domains`）：元氣網 `health.udn.com`、自由健康網 `health.ltn.com.tw`、康健 `commonhealth.com.tw`、Heho `heho.com.tw`、TVBS 健康 2.0 `health.tvbs.com.tw`、中央社 `cna.com.tw`；國際的 Medical Xpress、ScienceDaily、BBC Health、Guardian 健康版、STAT。
@@ -32,8 +32,8 @@ cd frontend && node scripts/weekly-period.mjs 2026-10-21 # 指定某一週
 - 官方：FDA、WHO、疾管署新聞稿列表（`https://www.cdc.gov.tw/Bulletin/List/MmgtpeidAR5Ooai4-fgHzQ`）、衛福部、健保署、食藥署。WHO 的新聞 RSS 停在舊資料，改用新聞 API：`https://www.who.int/api/news/newsitems?sf_culture=en&$orderby=PublicationDateAndTime desc&$top=60`；指引全文 PDF（`iris.who.int`）用 curl 下載可以讀。
 - 台灣醫界與國際醫界：用網路搜尋找本週的醫院、醫師、健保、醫糾、醫界人物新聞，再打開原始報導讀過；STAT News、Retraction Watch 看國際事件。Google News RSS 被 robots.txt 禁止，不用。
 - 正反觀點：找本週有正反雙方公開表態的議題（學會草案、政策爭議），雙方論點都要有原文出處。
-- 醫學史：本週日期的醫學人物生日、重大發現週年，用 Wikipedia API（`/api/rest_v1/page/summary/<title>` 或 `w/api.php?action=query&prop=extracts`）核對日期與事蹟。
-- 論壇：見藍圖 §5。Dcard 擋程式存取、A-Pen 條款禁止爬蟲與未經同意轉載，都不抓；使用者貼來的連結或內容才收。PTT 用站內搜尋 `https://www.ptt.cc/bbs/Gossiping/search?q=<關鍵字>+recommend:20`（加 cookie `over18=1`；中文關鍵字要編碼，用 `curl -G --data-urlencode "q=<關鍵字> recommend:20"`，直接把中文寫進網址會回 400），以文章網址的 Unix 時間篩出本期範圍；文章與推文都要讀過才寫摘要。
+- 醫學史：本週日期的醫學人物生日、重大發現週年，用網頁讀取工具開 Wikipedia 一般條目頁（`https://en.wikipedia.org/wiki/<title>`）核對日期與事蹟；Duet 讀不到 REST API。
+- 論壇：見 v6 §7。PTT 在 Duet 讀不到（網路擋 ptt.cc、robots.txt 也禁止站內搜尋），Dcard 擋程式存取、A-Pen 條款禁止爬蟲與未經同意轉載，都不抓；使用者貼來的連結或內容才收，文章與推文都要讀過才寫摘要。沒有就整段不寫，PR 說明不用列成讀不到的來源。
 - **每一則都要實際讀過來源**，記下原文標題、發表日、網址與關鍵數字。讀不到的不寫，常識性的補充也要找到出處（例如 Wikipedia），不憑記憶補。
 
 ## 3. 篩選
@@ -68,5 +68,5 @@ cd frontend && node scripts/weekly-period.mjs 2026-10-21 # 指定某一週
 
 - 更新 `temp/weekly-followups.md`、記 `UPDATE.md`、commit（不 push）。
 - 回報：各分段則數、頭條、對話那則、改了哪些知識頁、新增或結束的追蹤事件。使用者想改哪裡就直接改，評語累積後出新版藍圖。
-- 雲端排程時推到新分支 `weekly/<issue>` 並開 PR（合併即上線）；PR 說明列出「連不上或略過的來源」，使用者合併前可在本機請 Claude 補查（2026/11 實測：雲端擋下的 PTT、BMJ、JAMA RSS、Wikipedia API 在本機都讀得到）。
-- 本機「補齊周報」「合併周報」：照 v5 §8.1 補 NEJM 住院醫師精選、論壇熱議、雲端漏掉的大眾健康新聞，build 檢查、commit 後再合併；`git push` 前先問使用者。
+- 排程時推到新分支 `weekly/<issue>` 並開 PR（合併即上線，不自行合併）；PR 說明列出「連不上或略過的來源」。
+- 使用者在 Duet 頻道說「補齊周報」「合併周報」：照 v6 §8.1，由工作串補查讀不到的來源、補 NEJM 住院醫師精選、使用者貼來的論壇文章；「合併周報」依期別由舊到新合併所有還沒合併的周報 PR，build 通過、合併後確認 Vercel 部署與網站列表。

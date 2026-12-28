@@ -1,5 +1,10 @@
 <!-- UPDATE.md -->
 [2026/12/28]
+- **周報流程改成全部在 Claude Duet 跑（藍圖 weekly_v6）**: 不再需要本機補齊，產出、補齊、合併都在 phantomography 頻道
+  - NEJM 住院醫師精選改用 Gmail 連接器直接讀信，不再經行事曆收件匣與 `temp/nejm-briefing/`、不用 `used_in`
+  - 期刊摘要改用 PubMed 連接器、Wikipedia 用一般條目頁；PTT 在 Duet 讀不到（網路擋、robots.txt 禁止站內搜尋），論壇熱議只收使用者貼來的
+  - 「合併周報」寫進 v6 §8.1：由舊到新合併、解衝突規則、補後續連結、確認 Vercel 部署
+  - SKILL.md、MANUAL.md、CLAUDE.md 改指向 v6；TODO.md 拿掉「雲端讀不到 PTT」，改成 W50–W52 待補 NEJM 住院醫師精選
 - **Google Search Console 驗證與 sitemap 日期**: `_document.js` 加 google-site-verification 標記（網址前置字元驗證，每頁 head 都有）
   - sitemap 的 lastmod 沒有 `updated` 時改取 `date`，逐篇筆記與周報也有日期，新周報建置時自動列入
 - **合併周報 W50–W52**: 三期周報一起併進 main，解開 UPDATE.md、藍圖 v4／v5 已用過角色清單、追蹤清單的衝突（都保留較新一期的版本）
