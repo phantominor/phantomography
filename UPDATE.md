@@ -1,5 +1,7 @@
 <!-- UPDATE.md -->
 [2026/12/28]
+- **Google Search Console 驗證與 sitemap 日期**: `_document.js` 加 google-site-verification 標記（網址前置字元驗證，每頁 head 都有）
+  - sitemap 的 lastmod 沒有 `updated` 時改取 `date`，逐篇筆記與周報也有日期，新周報建置時自動列入
 - **合併周報 W50–W52**: 三期周報一起併進 main，解開 UPDATE.md、藍圖 v4／v5 已用過角色清單、追蹤清單的衝突（都保留較新一期的版本）
   - 補上合併後才能加的「後續」連結：第 50 週三班護病比、癌症新藥基金、hEDS 三則連到第 51 週；第 51 週茲卡與 MERS 那則連到第 52 週
 - **醫學周報 2026 第 52 週（雲端排程）**: 新增 `content/weekly/2026/2026-w52.md`，13 則
