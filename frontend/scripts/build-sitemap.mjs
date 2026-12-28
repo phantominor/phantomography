@@ -1,6 +1,6 @@
 // scripts/build-sitemap.mjs
 // 從 content/ 產生 public/sitemap.xml 與 public/robots.txt，由 npm 的 prebuild 自動執行。
-// draft、noindex 的頁面不列入；lastmod 取 frontmatter 的 updated（沒有就省略）。
+// draft、noindex 的頁面不列入；lastmod 取 frontmatter 的 updated，沒有就取 date（逐篇筆記、周報），都沒有就省略。
 
 import fs from 'fs';
 import path from 'path';
@@ -38,7 +38,7 @@ const urls = [];
 for (const file of walk(CONTENT_DIR)) {
   const { data } = matter(fs.readFileSync(file, 'utf8'));
   if (data.draft || data.noindex) continue;
-  const lastmod = dateString(data.updated);
+  const lastmod = dateString(data.updated || data.date);
   urls.push({ loc: SITE_URL + fileToUrl(file), lastmod });
 }
 urls.sort((a, b) => a.loc.localeCompare(b.loc));

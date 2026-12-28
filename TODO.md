@@ -6,7 +6,7 @@ phantomography 接下來的待辦事項。完成的項目直接刪掉（完成�
 
 ## 上線與部署
 
-- [ ] ⚪ 部署後到 Google Search Console 驗證網域、提交 `sitemap.xml`。
+- [ ] 🟡 Google Search Console：驗證標記已加（PR #10），合併上線後到 Search Console 按「驗證」，再提交 `sitemap.xml`（用網址前置字元資源 `https://phantomography.vercel.app/`，不是網域資源）。
 - [ ] ⚪ 部署後實機檢查：手機瀏覽器、深色模式、搜尋、連結預覽、favicon 與 apple-touch-icon。
 
 ## 內容：諸病微精（TWMLE 匯入的 33 頁）

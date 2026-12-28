@@ -8,6 +8,8 @@ export default function Document() {
   return (
     <Html lang="zh-TW">
       <Head>
+        {/* Google Search Console 網址前置字元驗證（HTML 標記），移除會讓驗證失效 */}
+        <meta name="google-site-verification" content="FxBhBl3TK1RnB6p38q7c6rDYxRfmdtnH5BOOVRT3Dso" />
         <link rel="icon" href="/logo.svg" type="image/svg+xml" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
