@@ -747,6 +747,7 @@ credit:
     - 長期：NOAC（Rivaroxaban, Apixaban）或 Warfarin。
     - 療程：可逆因子已去除 → 3 個月；idiopathic/unprovoked → 考慮長期。
 - **Systemic thrombolysis**：tPA/Alteplase。
+    - Submassive（中危）不建議常規溶栓：PEITHO-3（Lancet 2026）半劑量 alteplase（0.6 mg/kg）沒有減少 30 天死亡、惡化或復發（4% vs 5%），嚴重出血 6 例 vs 0 例。詳見 [[2026-w51#中危肺栓塞打半劑量 alteplase，沒有減少死亡或惡化，嚴重出血 6 例對 0 例：PEITHO-3 試驗|醫學周報 2026 第 51 週]]
 - **IVC filter**：抗凝血禁忌時、抗凝血治療中仍有復發 PE。
 - **手術（Embolectomy）**：thrombolysis 禁忌 + massive PE。
 
